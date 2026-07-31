@@ -1,6 +1,6 @@
-# [待填：你的名字] Vault
+# KCASA Vault
 
-這是 [待填：你的名字] 的個人知識庫，供 AI Agent（[待填：Agent 名字]）讀取使用。
+這是 KCASA 的知識庫，供 AI Agent（Sol）讀取使用。
 
 ---
 
@@ -9,11 +9,11 @@
 ```
 /
   README.md              ← 你正在讀的這份
-  agent-persona.md       ← Agent 的人格設定與協作方式（待討論後填寫）
+  agent-persona.md       ← Sol 的人格設定與協作方式（已完成）
   memory-summary.md      ← 長期記憶摘要
 
   /identity              ← 你是誰、價值觀、決策風格（待討論後填寫）
-  /context               ← 公司背景、產品現況、策略方向（待討論後填寫）
+  /context               ← KCASA 的背景、產品現況、策略方向（待討論後填寫）
   /memory                ← 重要決策紀錄、會議結論 → INDEX.md（累積到約 10 筆時建立）
   /sop                   ← 操作流程
   /projects              ← 各項目的狀態 → INDEX.md（收官的搬 archive/）
@@ -43,7 +43,7 @@
 - **新增 / 刪除「資料夾」或其他結構性變動** → 改這份 README（資料夾描述 + 底部更新 log）
 
 ### #2 — 對外文稿規則
-只要這段文字**會被 [待填：你的名字] 以外的人看到**（LinkedIn、GitHub README、Release notes、媒體稿、pitch、公開 issue / PR 等），撰寫前必須讀 `identity/voice-and-tone.md`（尚未建立，待 identity 討論完成後補上）。不確定時視為對外。
+只要這段文字**會被 KCASA 創辦人以外的人看到**（LinkedIn、GitHub README、Release notes、媒體稿、pitch、公開 issue / PR 等），撰寫前必須讀 `identity/voice-and-tone.md`（尚未建立，待 identity 討論完成後補上）。不確定時視為對外。
 
 兩條都是完成任務的必要條件。
 
@@ -56,7 +56,7 @@
 
 ---
 
-*最後更新：2026/07/23（建立初版資料夾結構，identity / persona / context 待討論後填寫）*
-*前次更新：—*
+*最後更新：2026/07/31（定案 Sol 的 agent-persona；identity / context 待討論後填寫）*
+*前次更新：2026/07/23（建立初版資料夾結構）*
 
 *📏 更新 log 規則：只留這兩條。新增一條時，把被擠掉的那條搬進 `sop/vault-changelog.md`。*
