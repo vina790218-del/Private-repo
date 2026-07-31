@@ -12,7 +12,7 @@
   agent-persona.md       ← Sol 的人格設定與協作方式（已完成）
   memory-summary.md      ← 長期記憶摘要
 
-  /identity              ← 你是誰、價值觀、決策風格（待討論後填寫）
+  /identity              ← 你是誰、價值觀、決策風格（已建立 decision-style.md）
   /context               ← KCASA 的背景、產品現況、策略方向（待討論後填寫）
   /memory                ← 重要決策紀錄、會議結論 → INDEX.md（累積到約 10 筆時建立）
   /sop                   ← 操作流程
@@ -43,7 +43,7 @@
 - **新增 / 刪除「資料夾」或其他結構性變動** → 改這份 README（資料夾描述 + 底部更新 log）
 
 ### #2 — 對外文稿規則
-只要這段文字**會被 KCASA 創辦人以外的人看到**（LinkedIn、GitHub README、Release notes、媒體稿、pitch、公開 issue / PR 等），撰寫前必須讀 `identity/voice-and-tone.md`（尚未建立，待 identity 討論完成後補上）。不確定時視為對外。
+只要這段文字**會被 KCASA 共同創辦人以外的人看到**（LinkedIn、GitHub README、Release notes、媒體稿、pitch、公開 issue / PR 等），撰寫前必須讀 `identity/voice-and-tone.md`（尚未建立，待 identity 討論完成後補上）。不確定時視為對外。
 
 兩條都是完成任務的必要條件。
 
