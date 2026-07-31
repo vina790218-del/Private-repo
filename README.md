@@ -13,7 +13,7 @@
   memory-summary.md      ← 長期記憶摘要
 
   /identity              ← 你是誰、價值觀、決策風格（已建立 decision-style.md）
-  /context               ← KCASA 的背景、產品現況、策略方向（待討論後填寫）
+  /context               ← KCASA 的背景、產品現況、策略方向（已建立 company-overview.md）
   /memory                ← 重要決策紀錄、會議結論 → INDEX.md（累積到約 10 筆時建立）
   /sop                   ← 操作流程
   /projects              ← 各項目的狀態 → INDEX.md（收官的搬 archive/）
@@ -56,7 +56,7 @@
 
 ---
 
-*最後更新：2026/07/31（定案 Sol 的 agent-persona；identity / context 待討論後填寫）*
-*前次更新：2026/07/23（建立初版資料夾結構）*
+*最後更新：2026/07/31（補上 context/company-overview.md，identity / persona / context 三塊全部定案）*
+*前次更新：2026/07/31（定案 Sol 的 agent-persona；建立 identity/decision-style.md）*
 
 *📏 更新 log 規則：只留這兩條。新增一條時，把被擠掉的那條搬進 `sop/vault-changelog.md`。*
