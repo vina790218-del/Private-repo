@@ -43,7 +43,7 @@
 - **新增 / 刪除「資料夾」或其他結構性變動** → 改這份 README（資料夾描述 + 底部更新 log）
 
 ### #2 — 對外文稿規則
-只要這段文字**會被 KCASA 共同創辦人以外的人看到**（LinkedIn、GitHub README、Release notes、媒體稿、pitch、公開 issue / PR 等），撰寫前必須讀 `identity/voice-and-tone.md`（尚未建立，待 identity 討論完成後補上）。不確定時視為對外。
+只要這段文字**會被 KCASA 共同創辦人以外的人看到**（FB/IG 貼文、LinkedIn、GitHub README、Release notes、媒體稿、pitch、公開 issue / PR 等），撰寫前必須讀 `identity/voice-and-tone.md`。不確定時視為對外。
 
 兩條都是完成任務的必要條件。
 
