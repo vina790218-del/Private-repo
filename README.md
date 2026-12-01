@@ -15,13 +15,27 @@
   /identity              ← 你是誰、價值觀、決策風格（已建立 decision-style.md）
   /context               ← KCASA 的背景、產品現況、策略方向（已建立 company-overview.md）
   /memory                ← 重要決策紀錄、會議結論 → INDEX.md（累積到約 10 筆時建立）
-  /sop                   ← 操作流程
+  /sop                   ← 操作流程（收官 after-action、索引體檢 vault-audit、Git 日常 git-workflow）
   /projects              ← 各項目的狀態 → INDEX.md（收官的搬 archive/）
   /people                ← 重要聯絡人背景
   /skills                ← Agent 的技能檔案（只放自己寫的）
 ```
 
 會堆疊的資料夾（`memory/`、`projects/`）各自維護一份 `INDEX.md` 放完整清單；這份 README 只留一行入口。進資料夾前先讀它的 `INDEX.md`（若尚未建立則直接讀資料夾內容）。
+
+## vault 外層：`~/Desktop/vina_cc/`
+
+所有 Claude Code 產出集中在 `vina_cc/`，依用途分類（vault 是其中一個子資料夾）：
+
+```
+vina_cc/
+  vault/          ← 這個知識庫
+  code/           ← 程式專案（kcasa-quote-admin、kcasa-faq-bot、kcasa-line-attendance、ezpage-clone、my-first-website）
+  backups/        ← 資料庫等備份
+  screenshots/    ← 截圖（ERP系統/、未分類/）
+```
+
+新專案一律建在 `code/` 底下，不要放桌面。（`kcasa-quote-admin` 在 `code/`，其 backups 在 `backups/`。）
 
 ## Agent 閱讀順序
 
@@ -56,7 +70,7 @@
 
 ---
 
-*最後更新：2026/07/31（補上 context/company-overview.md，identity / persona / context 三塊全部定案）*
-*前次更新：2026/07/31（定案 Sol 的 agent-persona；建立 identity/decision-style.md）*
+*最後更新：2026/12/01（sop/ 補上 after-action、vault-audit、git-workflow，對照 Vault for Founders v2）*
+*前次更新：2026/11/11（vina_cc 外層分類：code/、backups/、screenshots/）*
 
 *📏 更新 log 規則：只留這兩條。新增一條時，把被擠掉的那條搬進 `sop/vault-changelog.md`。*
